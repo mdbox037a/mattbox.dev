@@ -1,6 +1,6 @@
 # Visual Style & Design Guide
 
-This guide documents the design tokens, visual elements, typography, color palette, and layout rules for **mattbox.win**.
+This guide documents the design tokens, visual elements, typography, color palette, and layout rules for **mattbox.dev**.
 
 ---
 
