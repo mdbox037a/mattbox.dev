@@ -1,6 +1,6 @@
 # Documentation Index
 
-Welcome to the documentation for **mattbox.win**.
+Welcome to the documentation for **mattbox.dev**.
 
 ## 📖 Available Documentation
 

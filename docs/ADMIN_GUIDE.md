@@ -1,12 +1,12 @@
 # Site Administrator Guide
 
-Welcome to the **mattbox.win** Administrator Guide. This document provides everything you need to know about managing site content, understanding the Astro SSG architecture, and configuring Cloudflare Pages for automatic deployments.
+Welcome to the **mattbox.dev** Administrator Guide. This document provides everything you need to know about managing site content, understanding the Astro SSG architecture, and configuring Cloudflare Pages for automatic deployments.
 
 ---
 
 ## 🏗️ Architecture & Framework Overview
 
-**mattbox.win** is built as a static site using [Astro](https://astro.build/).
+**mattbox.dev** is built as a static site using [Astro](https://astro.build/).
 
 * **Static Site Generation (SSG)**: Astro compiles your source code, templates, and content files into raw, pre-rendered HTML, CSS, and SVG during the build phase (`npm run build`).
 * **Zero Client-Side JavaScript**: The generated output in `dist/` contains zero client-side JavaScript overhead, ensuring lightning-fast page load times and top performance metrics.
@@ -41,7 +41,7 @@ To modify the text or social links on the main page, open `src/content/site.json
 
 ```json
 {
-  "title": "mattbox.win",
+  "title": "mattbox.dev",
   "paragraphs": [
     "Thanks for stopping by! This is just my site for experimenting with Cloudflare :)",
     "Please don't judge me - I don't know anything about web development..."
@@ -61,7 +61,7 @@ To modify the text or social links on the main page, open `src/content/site.json
 
 Astro uses file-based routing based on files in `src/pages/`:
 1. Create a new `.astro` or `.md` file in `src/pages/` (e.g., `src/pages/about.astro` or `src/pages/projects.md`).
-2. Astro will automatically generate the route at `mattbox.win/about` or `mattbox.win/projects`.
+2. Astro will automatically generate the route at `mattbox.dev/about` or `mattbox.dev/projects`.
 
 ---
 
